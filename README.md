@@ -1,7 +1,5 @@
-# khyzr.ai, the preview
+# khyzr.ai, the preview (retired)
 
-A preview of khyzr.ai for colleagues: https://khyzr-creative.github.io/ai/
+This repository was a preview of khyzr.ai for colleagues. It was retired on 15 Dec 2026: every address under https://khyzr-creative.github.io/ai/ now sends visitors to the live site, https://khyzr.ai.
 
-This repository is built output and nothing else. It is replaced whole each time the preview is published, so a change made here is overwritten. The site's source is kept in its own repository.
-
-Questions about the brand go to [cisco@khyzr.com](mailto:cisco@khyzr.com).
+The repository is archived and kept for its history.
